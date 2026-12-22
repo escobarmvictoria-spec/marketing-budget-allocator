@@ -4,6 +4,8 @@ Where should the next euro of acquisition go? A small model that splits a budget
 
 **All data is synthetic and the business is fictional.**
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/escobarmvictoria-spec/marketing-budget-allocator/blob/main/demo.ipynb)
+
 ## How it works
 
 1. **Lifetime value:** discounted contribution per customer, using margin and churn.
