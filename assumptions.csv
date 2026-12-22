@@ -1,0 +1,12 @@
+name,value,note
+budget,500000,Extra acquisition budget for one year (EUR)
+block,5000,Allocation step (EUR)
+hurdle,1.2,Fund a block only if lifetime value / marginal CAC is at least this
+price,240,Annual revenue per customer (EUR)
+margin,0.60,Share of revenue kept as contribution
+churn,0.35,Share of customers lost per year
+discount,0.10,Annual discount rate
+referral_cac,90,Fixed cost per referred customer (EUR)
+referral_cap,800,Maximum referred customers per year
+affiliate_cac,200,Fixed cost per affiliate customer (EUR)
+affiliate_cap,500,Maximum affiliate customers per year
